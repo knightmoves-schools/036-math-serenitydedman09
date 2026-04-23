@@ -5,4 +5,4 @@ let quotient = product / 2;
 let remainder = product % 2;
 
 document.getElementById("remainder").innerHTML = remainder;
-document.getElementById("result").innerHTML = quotient;
+document.getElementById("result").innerHTML = remainder;
